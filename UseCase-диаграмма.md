@@ -1,1 +1,1 @@
-![](/main/usecasenew.png)
+![](/doc/img/use_case.png)
