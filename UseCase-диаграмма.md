@@ -1,1 +1,1 @@
-![](https://github.com/glbzhrnv/Project-221-353/blob/main/usecasenew.png)
+![](/main/usecasenew.png)
