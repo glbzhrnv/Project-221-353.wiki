@@ -1,1 +1,1 @@
-![img](https://raw.githubusercontent.com/glbzhrnv/Project-221-353/main/doc/img/use_case.png)
+![img](https://github.com/glbzhrnv/Project-221-353/blob/main/doc/img/usecase.png)
